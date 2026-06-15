@@ -1,0 +1,276 @@
+beat_num,lat,lon,stability,tier,tier_label,patrol_rec,total_crimes,rf_risk,knn_risk,svm_risk,lr_risk
+111,41.884650262,-87.627876698,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,7638,0.9009,0.8876,0.8354,0.5277
+112,41.88171846,-87.627760426,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,6220,0.8787,0.8652,0.8196,0.5302
+113,41.878177032,-87.627667799,0.2,2,Transitional,Elevated patrol — weekly commander review,3529,0.5453,0.7517,0.7811,0.5322
+114,41.884484068,-87.620594534,0.8,2,Transitional,Elevated patrol — weekly commander review,5019,0.9035,0.8909,0.8472,0.5373
+121,41.88058568,-87.641765096,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2808,0.3071,0.6297,0.7715,0.5141
+122,41.882801302,-87.633378182,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,6419,0.8204,0.804,0.7934,0.5208
+123,41.871362551,-87.62751574,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,8474,0.8738,0.8185,0.7329,0.5395
+124,41.868541914,-87.639594427,0.6,2,Transitional,Elevated patrol — weekly commander review,4424,0.8302,0.784,0.6797,0.5302
+131,41.858704604,-87.625816668,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5772,0.8741,0.9056,0.6529,0.5519
+132,41.857279216,-87.622325051,0.4,2,Transitional,Elevated patrol — weekly commander review,4041,0.9109,0.9278,0.674,0.5575
+133,41.842695834,-87.623292218,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4631,0.8864,0.8923,0.5623,0.5735
+211,41.834155131,-87.616978684,0.8,2,Transitional,Elevated patrol — weekly commander review,4429,0.7842,0.6439,0.5364,0.5869
+212,41.828625107,-87.614451899,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5277,0.723,0.4843,0.5222,0.5952
+213,41.821328383,-87.623203203,0.2,2,Transitional,Elevated patrol — weekly commander review,3855,0.1872,0.2881,0.4418,0.5935
+214,41.820248497,-87.608062183,0.4,2,Transitional,Elevated patrol — weekly commander review,3670,0.2514,0.3903,0.5624,0.6097
+215,41.81311503,-87.622395616,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3044,0.1312,0.1241,0.4232,0.6029
+221,41.812540996,-87.608263758,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2987,0.2467,0.3076,0.518,0.6146
+222,41.80881783,-87.596182616,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,6013,0.5032,0.5564,0.6509,0.6338
+223,41.806674857,-87.61010008400001,0.6,2,Transitional,Elevated patrol — weekly commander review,3962,0.3115,0.2701,0.4958,0.6217
+224,41.806540687,-87.621194573,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3218,0.1574,0.0865,0.4213,0.6117
+225,41.794672085,-87.624575006,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2516,0.1127,0.0372,0.3834,0.6167
+231,41.796005609,-87.61919710500001,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3170,0.1382,0.0869,0.4317,0.6232
+232,41.788431987,-87.621708365,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3090,0.1093,0.105,0.4233,0.6291
+233,41.798765398,-87.603914707,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2583,0.2876,0.3668,0.5413,0.6375
+234,41.799517158,-87.588481602,0.6,2,Transitional,Elevated patrol — weekly commander review,4657,0.6366,0.6552,0.7109,0.6504
+235,41.793159155,-87.590319472,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2403,0.2581,0.5045,0.6493,0.6547
+311,41.783025807,-87.620598031,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2917,0.1432,0.3788,0.4511,0.6333
+312,41.777819085,-87.615517372,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5141,0.6878,0.5597,0.4942,0.6453
+313,41.78306148,-87.609700893,0.2,2,Transitional,Elevated patrol — weekly commander review,3973,0.1719,0.4246,0.509,0.6439
+314,41.781570979,-87.593130415,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3391,0.2838,0.503,0.661,0.6611
+321,41.774206217,-87.6040546705,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,6188,0.835,0.6443,0.5884,0.6607
+322,41.768633353,-87.620195828,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4788,0.842,0.738,0.4828,0.6485
+323,41.762216804,-87.613913518,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5712,0.8593,0.8448,0.5256,0.6604
+324,41.763666319,-87.5870533435,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5940,0.8084,0.7938,0.6878,0.6823
+331,41.769802074,-87.572654154,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,6839,0.7795,0.7581,0.8345,0.6885
+332,41.77077466,-87.583848295,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5455,0.8081,0.7253,0.7376,0.6793
+333,41.764375325,-87.57627519,0.4,2,Transitional,Elevated patrol — weekly commander review,3866,0.6181,0.7158,0.7949,0.6938
+334,41.762007537,-87.563193271,0.8,2,Transitional,Elevated patrol — weekly commander review,4434,0.7826,0.8865,0.8706,0.7032
+411,41.751501435,-87.589424482,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4841,0.9799,0.9483,0.7383,0.6898
+412,41.738053229,-87.582257061,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5371,0.975,0.978,0.7763,0.7102
+413,41.727665325000004,-87.585119891,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5400,0.9759,0.9729,0.7542,0.7178
+414,41.752459682,-87.576005137,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,7109,0.9715,0.9062,0.8265,0.7021
+421,41.755734302,-87.560038788,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,9902,0.9739,0.9862,0.9159,0.7122
+422,41.749986367,-87.557700049,0.8,2,Transitional,Elevated patrol — weekly commander review,4387,0.9747,0.9924,0.9108,0.7193
+423,41.736817351,-87.55717051650001,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,8430,0.9756,0.9917,0.8782,0.7313
+424,41.73658194,-87.546871437,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4967,0.9708,0.9975,0.9104,0.7384
+431,41.718498224,-87.567818841,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5504,0.9468,0.8352,0.7764,0.7396
+432,41.705500918,-87.535288257,0.8,2,Transitional,Elevated patrol — weekly commander review,4635,0.8078,0.8326,0.7935,0.7714
+433,41.658243426,-87.542472012,0.4,2,Transitional,Elevated patrol — weekly commander review,3871,0.1654,0.1818,0.3653,0.7973
+434,41.703699517,-87.563981957,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2585,0.3912,0.5504,0.709,0.7539
+511,41.7128757305,-87.620567057,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,8864,0.9614,0.9546,0.7968,0.7009
+512,41.703788759999995,-87.618606996,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5818,0.9198,0.8322,0.821,0.7113
+513,41.695942666,-87.620840409,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,6105,0.8877,0.7102,0.8408,0.7171
+522,41.684199655,-87.627764154,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4938,0.8895,0.7068,0.8879,0.7181
+523,41.668840878,-87.635317382,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5919,0.924,0.8443,0.9265,0.7275
+524,41.680571712,-87.645321657,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5537,0.9438,0.9805,0.9401,0.7069
+531,41.6900266185,-87.61332723449999,0.6,2,Transitional,Elevated patrol — weekly commander review,3986,0.2506,0.4908,0.8389,0.7254
+532,41.677268226,-87.6192349115,0.6,2,Transitional,Elevated patrol — weekly commander review,3916,0.2599,0.4377,0.8687,0.7324
+533,41.655820179,-87.605121176,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5965,0.7686,0.7988,0.8174,0.7595
+611,41.751245684,-87.6671066285,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5588,0.9894,0.9169,0.7286,0.6172
+612,41.751807048,-87.655421615,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,7173,0.9902,0.8433,0.6835,0.6278
+613,41.742498583,-87.650991641,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5118,0.991,0.9435,0.7374,0.6431
+614,41.742620493,-87.664540959,0.8,2,Transitional,Elevated patrol — weekly commander review,4304,0.9876,0.96,0.7796,0.6299
+621,41.753313456,-87.643109946,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,7185,0.993,0.8197,0.6517,0.6401
+622,41.74099774,-87.634043876,0.8,2,Transitional,Elevated patrol — weekly commander review,4507,0.9924,0.9821,0.7273,0.6622
+623,41.751098403,-87.624633337,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,7225,0.9928,0.9552,0.6721,0.6564
+624,41.751344208,-87.605364858,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,9046,0.9923,0.9988,0.7526,0.6724
+631,41.74689218,-87.60505473,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,8296,0.9923,0.9998,0.7668,0.678
+632,41.737875026,-87.607189928,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,7132,0.9924,0.9997,0.7746,0.6829
+633,41.727767454,-87.60845339900001,0.6,2,Transitional,Elevated patrol — weekly commander review,4168,0.9921,0.9995,0.8015,0.694
+634,41.726320396,-87.627768243,0.8,2,Transitional,Elevated patrol — weekly commander review,4581,0.9922,0.9989,0.7883,0.6798
+711,41.784977934,-87.638185818,0.4,2,Transitional,Elevated patrol — weekly commander review,3639,0.2859,0.3146,0.4784,0.6088
+712,41.78701723,-87.649847378,0.8,2,Transitional,Elevated patrol — weekly commander review,4580,0.421,0.5274,0.4515,0.596
+713,41.786429601,-87.6606444405,0.8,2,Transitional,Elevated patrol — weekly commander review,4938,0.4248,0.5267,0.4735,0.5874
+714,41.782607522,-87.66917368,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2435,0.358,0.387,0.5282,0.5832
+715,41.791255705,-87.670492074,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2589,0.3433,0.3614,0.4911,0.5729
+722,41.773875029,-87.633828531,0.4,2,Transitional,Elevated patrol — weekly commander review,3868,0.3108,0.3003,0.5543,0.625
+723,41.775172399,-87.644677854,0.6,2,Transitional,Elevated patrol — weekly commander review,4212,0.361,0.3252,0.523,0.6139
+724,41.773564487,-87.653767961,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3457,0.3628,0.3579,0.5368,0.6064
+725,41.773961514,-87.66400571,0.6,2,Transitional,Elevated patrol — weekly commander review,4612,0.4037,0.4516,0.5607,0.5965
+726,41.774702255,-87.67267695,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2831,0.3562,0.4458,0.6046,0.5859
+731,41.764550342,-87.629803234,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4475,0.5901,0.5308,0.632,0.6393
+732,41.764445672,-87.640143161,0.2,2,Transitional,Elevated patrol — weekly commander review,3519,0.2868,0.3532,0.6066,0.6298
+733,41.764357195,-87.648122217,0.6,2,Transitional,Elevated patrol — weekly commander review,3952,0.3207,0.282,0.6044,0.6222
+734,41.764126453,-87.658961254,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3317,0.3576,0.3982,0.6228,0.6123
+735,41.764682386,-87.669865412,0.6,2,Transitional,Elevated patrol — weekly commander review,4263,0.4264,0.5845,0.6635,0.6028
+811,41.7922643795,-87.780130326,0.2,2,Transitional,Elevated patrol — weekly commander review,3460,0.1396,0.0109,0.4088,0.4578
+812,41.777857433,-87.775112476,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3333,0.2103,0.0412,0.4522,0.4783
+813,41.7850751945,-87.7358956975,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,6014,0.7855,0.7856,0.7817,0.5129
+814,41.799741226,-87.74930762,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3301,0.3122,0.3238,0.7584,0.4796
+815,41.8034554005,-87.730540608,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5070,0.5587,0.6582,0.7694,0.4959
+821,41.808097749,-87.710273002,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3358,0.47,0.4673,0.6951,0.5111
+822,41.792839129,-87.710840721,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4501,0.7108,0.7771,0.7243,0.5285
+823,41.779040428,-87.702519875,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,7394,0.84,0.9498,0.73,0.5504
+824,41.787901896,-87.692500624,0.8,2,Transitional,Elevated patrol — weekly commander review,4355,0.8079,0.8014,0.6328,0.5506
+825,41.779217525,-87.686164728,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4932,0.8469,0.8958,0.6454,0.5677
+831,41.770074093,-87.694501185,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5832,0.8654,0.9859,0.7483,0.5678
+832,41.769380578,-87.683530209,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5318,0.8609,0.9188,0.6921,0.5817
+833,41.76412214,-87.724995016,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4869,0.886,0.9789,0.8168,0.5462
+834,41.744024043,-87.721633852,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5267,0.9281,0.998,0.8642,0.5704
+835,41.749876545,-87.69171991,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5652,0.9212,0.9812,0.8206,0.5915
+911,41.824769726,-87.694844253,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2359,0.2332,0.2348,0.5041,0.5054
+912,41.830407799,-87.671797422,0.4,2,Transitional,Elevated patrol — weekly commander review,3862,0.1904,0.1923,0.337,0.5259
+913,41.837943107,-87.651698101,0.2,2,Transitional,Elevated patrol — weekly commander review,3642,0.2063,0.129,0.2909,0.5381
+914,41.849057323,-87.63475324,0.8,2,Transitional,Elevated patrol — weekly commander review,4545,0.5825,0.5091,0.3665,0.5448
+915,41.830760101,-87.639608133,0.2,2,Transitional,Elevated patrol — weekly commander review,3881,0.1581,0.1762,0.3588,0.5591
+921,41.819016131,-87.694524884,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2757,0.217,0.2504,0.5109,0.5147
+922,41.81104433,-87.69195266450001,0.4,2,Transitional,Elevated patrol — weekly commander review,4070,0.3044,0.3186,0.5233,0.5274
+923,41.79834999,-87.692708178,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3331,0.2339,0.4865,0.5825,0.5409
+924,41.811551206,-87.668691875,0.6,2,Transitional,Elevated patrol — weekly commander review,4181,0.2556,0.2626,0.382,0.5477
+925,41.815060949,-87.637714542,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3229,0.1533,0.0359,0.4059,0.5763
+931,41.805756349,-87.672142462,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3418,0.171,0.229,0.4201,0.5526
+932,41.796956837,-87.6720075645,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3030,0.1477,0.1863,0.456,0.5625
+933,41.805902172,-87.658736168,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3017,0.1332,0.121,0.3843,0.5672
+934,41.797180299,-87.654937389,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3228,0.1217,0.0936,0.4252,0.5773
+935,41.799050452,-87.634395105,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2280,0.1277,0.0287,0.4734,0.5928
+1011,41.863842903,-87.722659484,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,7159,0.7913,0.7983,0.6852,0.4357
+1012,41.855876289,-87.728603524,0.2,2,Transitional,Elevated patrol — weekly commander review,3697,0.6288,0.7076,0.7267,0.4384
+1013,41.848797844,-87.724727393,0.8,2,Transitional,Elevated patrol — weekly commander review,4388,0.6788,0.7447,0.6889,0.4514
+1014,41.8560813185,-87.720113665,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4546,0.7171,0.808,0.6618,0.4476
+1021,41.861814448,-87.7115331965,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5592,0.7756,0.8957,0.5842,0.4504
+1022,41.860676824,-87.704429782,0.8,2,Transitional,Elevated patrol — weekly commander review,4735,0.6026,0.7293,0.5018,0.4608
+1023,41.857413243,-87.693917306,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3246,0.4392,0.4477,0.3945,0.474
+1024,41.850552999,-87.710215788,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4507,0.6905,0.7097,0.5709,0.4645
+1031,41.8398999185,-87.725746539,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4520,0.6735,0.7428,0.7012,0.4609
+1032,41.841532839,-87.710949072,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2594,0.5426,0.5679,0.5867,0.4743
+1033,41.846442519,-87.70140012249999,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3140,0.4118,0.4395,0.4783,0.4783
+1034,41.849291509,-87.685328677,0.6,2,Transitional,Elevated patrol — weekly commander review,4030,0.4578,0.4114,0.3416,0.4917
+1111,41.897926085,-87.733595603,0.6,2,Transitional,Elevated patrol — weekly commander review,3991,0.4919,0.47,0.7003,0.3893
+1112,41.898204762,-87.720539406,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,7873,0.6889,0.786,0.6225,0.4015
+1113,41.880545347500004,-87.738832642,0.8,2,Transitional,Elevated patrol — weekly commander review,4988,0.6051,0.6295,0.739,0.4024
+1114,41.884574338,-87.729362034,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2687,0.4909,0.4969,0.695,0.4096
+1115,41.879264837,-87.729141019,0.4,2,Transitional,Elevated patrol — weekly commander review,3919,0.4913,0.543,0.6957,0.4128
+1121,41.895478621,-87.712175288,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,6399,0.6926,0.8234,0.5237,0.4145
+1122,41.881851827,-87.72201297250001,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,6268,0.6688,0.7257,0.6236,0.4164
+1123,41.884670744,-87.711210293,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4660,0.6681,0.7608,0.5084,0.4259
+1124,41.87875406,-87.702619904,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3193,0.4503,0.5688,0.423,0.439
+1125,41.877545896,-87.690074713,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,1697,0.3955,0.3743,0.3119,0.4517
+1131,41.874127418,-87.738205124,0.8,2,Transitional,Elevated patrol — weekly commander review,4665,0.79,0.7179,0.7422,0.4122
+1132,41.8733960435,-87.72547164,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,6762,0.794,0.7193,0.6666,0.4235
+1133,41.871730111,-87.717317244,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,6448,0.8287,0.8498,0.5776,0.4326
+1134,41.870975935,-87.705924314,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5200,0.7407,0.7616,0.4691,0.445
+1135,41.871988266,-87.695178701,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4799,0.6063,0.5029,0.3516,0.4563
+1211,41.899293285,-87.696872817,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3455,0.2252,0.143,0.3009,0.4224
+1212,41.8996056375,-87.680908877,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3072,0.2387,0.113,0.2133,0.4389
+1213,41.899430629,-87.665865852,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3224,0.2834,0.242,0.1943,0.456
+1214,41.888701814,-87.64867829,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,6249,0.6706,0.8425,0.2629,0.4866
+1215,41.8914792385,-87.664337919,0.4,2,Transitional,Elevated patrol — weekly commander review,3914,0.3251,0.3552,0.2011,0.4664
+1221,41.893195784499994,-87.685837448,0.4,2,Transitional,Elevated patrol — weekly commander review,3996,0.258,0.2217,0.2608,0.4398
+1222,41.882929908,-87.699507229,0.2,2,Transitional,Elevated patrol — weekly commander review,3352,0.3361,0.2827,0.3279,0.438
+1223,41.882407184,-87.681699387,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4659,0.3702,0.3309,0.2252,0.4566
+1224,41.883354174,-87.659532917,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5115,0.5459,0.6733,0.2231,0.4809
+1225,41.876108306,-87.6814125745,0.4,2,Transitional,Elevated patrol — weekly commander review,3906,0.381,0.3723,0.2316,0.4653
+1231,41.873175744,-87.6641001025,0.4,2,Transitional,Elevated patrol — weekly commander review,4254,0.507,0.6223,0.2098,0.4837
+1232,41.876579452,-87.651331272,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5728,0.6739,0.7901,0.2482,0.4974
+1233,41.863375231,-87.660316681,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4847,0.5068,0.6275,0.2247,0.4975
+1234,41.855036816500004,-87.674732825,0.6,2,Transitional,Elevated patrol — weekly commander review,3838,0.2943,0.3254,0.2482,0.4918
+1235,41.855840595,-87.651825363,0.4,2,Transitional,Elevated patrol — weekly commander review,3790,0.3623,0.5319,0.2782,0.5165
+1411,41.932621275,-87.698020434,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2817,0.0273,0.0025,0.1882,0.3841
+1412,41.93203174,-87.71136815899999,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2748,0.036,0.0004,0.256,0.3702
+1413,41.921910875500004,-87.7121522245,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2242,0.0338,0.0,0.2846,0.3829
+1414,41.923829531,-87.702107001,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3135,0.0236,0.0007,0.2132,0.3931
+1421,41.913018655,-87.700813121,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2773,0.0281,0.0059,0.2238,0.4018
+1422,41.910006799,-87.711714573,0.4,2,Transitional,Elevated patrol — weekly commander review,3971,0.1655,0.0013,0.3009,0.3955
+1423,41.9065938245,-87.693118937,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3062,0.233,0.055,0.1975,0.4164
+1424,41.907074817,-87.676252259,0.8,2,Transitional,Elevated patrol — weekly commander review,5091,0.293,0.3157,0.16,0.4361
+1431,41.921442128,-87.691898319,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2415,0.0227,0.0207,0.1751,0.4026
+1432,41.923595936,-87.683199007,0.4,2,Transitional,Elevated patrol — weekly commander review,3683,0.0256,0.0838,0.1473,0.4096
+1433,41.908314204,-87.667554656,0.4,2,Transitional,Elevated patrol — weekly commander review,3829,0.1948,0.2543,0.1618,0.4431
+1434,41.913060608,-87.6810528835,0.2,2,Transitional,Elevated patrol — weekly commander review,3768,0.042,0.159,0.1582,0.4225
+1511,41.896587874,-87.770087414,0.2,2,Transitional,Elevated patrol — weekly commander review,3719,0.1315,0.3438,0.573,0.3516
+1512,41.88489739,-87.769201773,0.2,2,Transitional,Elevated patrol — weekly commander review,3569,0.183,0.3822,0.5841,0.3627
+1513,41.879747044,-87.770170439,0.2,2,Transitional,Elevated patrol — weekly commander review,3771,0.1739,0.3982,0.5924,0.3724
+1522,41.877809197,-87.760373544,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,6388,0.8717,0.7506,0.5921,0.3797
+1523,41.886393351,-87.76187200300001,0.4,2,Transitional,Elevated patrol — weekly commander review,4150,0.8359,0.6937,0.5911,0.3696
+1524,41.894925002,-87.760743469,0.4,2,Transitional,Elevated patrol — weekly commander review,4263,0.8267,0.6951,0.5731,0.3607
+1531,41.897712707,-87.750850275,0.8,2,Transitional,Elevated patrol — weekly commander review,4415,0.8518,0.9408,0.549,0.3684
+1532,41.886668404,-87.750506095,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5179,0.8672,0.9583,0.5698,0.3794
+1533,41.877612089,-87.749169703,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,7556,0.8834,0.9726,0.5747,0.3911
+1611,41.9973418415,-87.7980163625,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2350,0.0832,0.1168,0.1286,0.2336
+1612,41.989108669000004,-87.811044348,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,1996,0.0759,0.0295,0.1061,0.2321
+1613,41.977125133,-87.804734637,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2125,0.1096,0.0894,0.1508,0.2496
+1614,41.977124702,-87.84003754950001,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2632,0.0962,0.0,0.029,0.2241
+1621,41.995753642,-87.760988748,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,1471,0.2335,0.4149,0.2212,0.2659
+1622,41.972952126500005,-87.77641951,0.8,2,Transitional,Elevated patrol — weekly commander review,4388,0.416,0.5615,0.2636,0.2724
+1623,41.969842081,-87.760952199,0.8,2,Transitional,Elevated patrol — weekly commander review,4163,0.4128,0.5312,0.294,0.2907
+1624,41.956795515,-87.764669177,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3467,0.2259,0.3904,0.324,0.2987
+1631,41.945116679,-87.818986081,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2709,0.1007,0.0051,0.1057,0.2621
+1632,41.9460695525,-87.796424031,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3014,0.1307,0.1405,0.2531,0.2792
+1633,41.945687469,-87.770191021,0.8,2,Transitional,Elevated patrol — weekly commander review,4331,0.3011,0.4828,0.3675,0.3009
+1634,41.944549335,-87.75327744,0.2,2,Transitional,Elevated patrol — weekly commander review,3680,0.1748,0.2034,0.3615,0.3182
+1650,41.976182125,-87.876421145,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,90,0.0827,0.0,0.0054,0.2012
+1651,41.976290414,-87.905227221,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,1976,0.0838,0.0,0.0014,0.1817
+1652,41.9764212,-87.904976266,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,350,0.0856,0.0,0.0018,0.18
+1653,41.976762981,-87.900983721,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,885,0.0918,0.0037,0.0051,0.1828
+1654,41.985157942,-87.886920464,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,1568,0.0697,0.0007,0.0057,0.1836
+1655,41.974861952,-87.890372151,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,476,0.0994,0.0,0.0027,0.19
+1711,41.990159786,-87.717455138,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3337,0.2155,0.3172,0.1319,0.3011
+1712,41.971329478,-87.724575103,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4867,0.3462,0.4195,0.1567,0.3166
+1713,41.968465176,-87.70854469,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2494,0.2081,0.2651,0.1176,0.3337
+1722,41.960193598000004,-87.734887685,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3596,0.2386,0.2422,0.2139,0.3184
+1723,41.961904923,-87.719437779,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5036,0.2859,0.3742,0.1538,0.3312
+1724,41.960078115,-87.707105584,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3244,0.1367,0.1768,0.1236,0.3461
+1731,41.943957568,-87.736084376,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3337,0.1415,0.1113,0.2519,0.3323
+1732,41.945238279,-87.719981276,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3648,0.139,0.1821,0.1783,0.347
+1733,41.94735718,-87.706298949,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3289,0.096,0.0955,0.1326,0.3605
+1811,41.921060646,-87.65869983,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2410,0.0913,0.178,0.2253,0.4325
+1812,41.922332671,-87.64665689,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2685,0.1156,0.3082,0.3808,0.4433
+1813,41.913744362,-87.648275815,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,1691,0.1465,0.4191,0.398,0.4524
+1814,41.915259074,-87.63585519,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2838,0.1127,0.517,0.6113,0.462
+1821,41.907081038499996,-87.638372667,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5332,0.7416,0.6864,0.5849,0.4675
+1822,41.908462531,-87.648129987,0.4,2,Transitional,Elevated patrol — weekly commander review,4223,0.6814,0.5296,0.379,0.4599
+1823,41.899338263,-87.637698101,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2254,0.6522,0.7357,0.5711,0.4737
+1824,41.903478069,-87.629904979,0.8,2,Transitional,Elevated patrol — weekly commander review,4801,0.9311,0.8786,0.7461,0.4795
+1831,41.890816387,-87.633062369,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,8511,0.8874,0.9119,0.6927,0.4898
+1832,41.894803574,-87.630523558,0.8,2,Transitional,Elevated patrol — weekly commander review,4641,0.9467,0.9407,0.7364,0.4878
+1833,41.897895128,-87.624206307,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5758,0.9519,0.9842,0.8385,0.4926
+1834,41.892143457,-87.624109917,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,13529,0.9714,0.9868,0.8631,0.5
+1911,41.963267769,-87.68819119,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3625,0.1231,0.0684,0.1166,0.357
+1912,41.961628063,-87.670947661,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2898,0.1074,0.0336,0.1516,0.3741
+1913,41.965297382,-87.659932733,0.2,2,Transitional,Elevated patrol — weekly commander review,3591,0.1307,0.1686,0.2005,0.3822
+1914,41.965457044,-87.653311573,0.6,2,Transitional,Elevated patrol — weekly commander review,4144,0.3134,0.2894,0.2686,0.3864
+1915,41.958474197,-87.651901398,0.2,2,Transitional,Elevated patrol — weekly commander review,3563,0.2238,0.3468,0.2978,0.3963
+1921,41.946313902,-87.686391447,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2263,0.1058,0.0056,0.1251,0.3773
+1922,41.945714649,-87.669468771,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3463,0.1063,0.06,0.1645,0.392
+1923,41.949957848,-87.653928898,0.2,2,Transitional,Elevated patrol — weekly commander review,3595,0.1541,0.3355,0.2715,0.4016
+1924,41.943874988,-87.65417621,0.8,2,Transitional,Elevated patrol — weekly commander review,5209,0.3134,0.495,0.306,0.4121
+1925,41.946212132,-87.646281883,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5347,0.8289,0.6324,0.4101,0.4161
+1931,41.932966188,-87.674482846,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3098,0.0988,0.0214,0.1558,0.4
+1932,41.9282642955,-87.662088272,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2348,0.1335,0.2253,0.2493,0.4191
+1933,41.93743245,-87.653288878,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3384,0.2263,0.4489,0.3019,0.4187
+1934,41.936046155,-87.644305471,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4611,0.874,0.7218,0.4667,0.4291
+1935,41.9299925105,-87.644017035,0.6,2,Transitional,Elevated patrol — weekly commander review,4422,0.7701,0.6619,0.4643,0.4359
+2011,41.9822178125,-87.694508242,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4538,0.3745,0.496,0.1227,0.3285
+2012,41.9806850865,-87.67210953200001,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2244,0.1218,0.0683,0.1604,0.3501
+2013,41.984510078,-87.664546613,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2297,0.1096,0.0094,0.2062,0.3553
+2022,41.986261826,-87.656698044,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2098,0.1061,0.0323,0.2558,0.3578
+2023,41.980045979,-87.656591889,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2893,0.1045,0.0465,0.2604,0.3669
+2024,41.972845315,-87.654899332,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2579,0.1203,0.1093,0.3059,0.3765
+2031,41.971954535,-87.693210741,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2350,0.1865,0.3049,0.1255,0.3408
+2032,41.971130444,-87.6747369355,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,1800,0.0957,0.0362,0.1618,0.36
+2033,41.97326536,-87.659806667,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,1987,0.094,0.0469,0.2388,0.371
+2211,41.697941633,-87.70331898,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3202,0.2697,0.1464,0.2261,0.6199
+2212,41.691822417,-87.672013874,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4873,0.5657,0.7002,0.3625,0.6539
+2213,41.7166734365,-87.662675794,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3502,0.3795,0.3739,0.4268,0.6374
+2221,41.72930786,-87.663197008,0.4,2,Transitional,Elevated patrol — weekly commander review,3819,0.2952,0.2784,0.3979,0.6234
+2222,41.729986193,-87.654539536,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4593,0.6585,0.5774,0.5417,0.6323
+2223,41.724091668499995,-87.641417336,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5448,0.7209,0.8091,0.7137,0.65
+2232,41.708202296,-87.6440242,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4290,0.6361,0.6362,0.6654,0.663
+2233,41.695082923,-87.63878284649999,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3518,0.4194,0.47,0.7172,0.6807
+2234,41.68902876,-87.655951776,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4635,0.6148,0.7368,0.5162,0.6722
+2411,42.011949635,-87.690537912,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4730,0.7853,0.7943,0.4168,0.2994
+2412,41.999422228,-87.69161858,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4481,0.9199,0.8381,0.3979,0.3112
+2413,41.99445207,-87.691570415,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,6051,0.9216,0.8905,0.382,0.3163
+2422,42.019399237,-87.672198152,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5772,0.6263,0.4895,0.5563,0.311
+2423,42.012741219,-87.666859849,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3135,0.2879,0.4481,0.5831,0.3201
+2424,42.014381981,-87.679077469,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3378,0.3497,0.5147,0.4864,0.3095
+2431,42.007280525,-87.666219555,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2496,0.2897,0.4558,0.5806,0.3273
+2432,42.001382198,-87.66557559649999,0.8,2,Transitional,Elevated patrol — weekly commander review,4300,0.8395,0.5759,0.5871,0.3331
+2433,41.993615443,-87.66034393,0.8,2,Transitional,Elevated patrol — weekly commander review,4558,0.8761,0.6914,0.6185,0.3442
+2511,41.934431141,-87.791814422,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2875,0.1943,0.4164,0.2336,0.2845
+2512,41.923672617,-87.787154968,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5577,0.501,0.4852,0.2552,0.297
+2513,41.91165837,-87.785212004,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2144,0.2926,0.4188,0.2388,0.3093
+2514,41.933096864,-87.765830579,0.4,2,Transitional,Elevated patrol — weekly commander review,3967,0.2936,0.4147,0.275,0.3093
+2515,41.922814027,-87.765956943,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4757,0.4783,0.4781,0.2709,0.3189
+2521,41.931582515,-87.746915859,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5286,0.4648,0.4907,0.2728,0.3271
+2522,41.920573890499995,-87.74612757,0.2,2,Transitional,Elevated patrol — weekly commander review,3722,0.3381,0.4906,0.2599,0.3415
+2523,41.935661134,-87.725890129,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3227,0.1199,0.1218,0.2755,0.3415
+2524,41.927273535,-87.725961572,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2751,0.1507,0.1742,0.2662,0.349
+2525,41.920303269,-87.72419861750001,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,2348,0.1536,0.1789,0.2525,0.3582
+2531,41.908452786,-87.770659406,0.0,3,Non-Hotspot,Standard patrol — monthly review sufficient,3249,0.2185,0.4603,0.265,0.3279
+2532,41.908185816,-87.760644255,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,4637,0.6838,0.636,0.2555,0.3364
+2533,41.909664252,-87.747016581,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,6512,0.6758,0.678,0.2559,0.3485
+2534,41.908609283,-87.73050165800001,1.0,1,Persistent Hotspot,High-density patrol — daily briefing required,5358,0.6111,0.4385,0.2323,0.3633
+2535,41.90860618,-87.722735236,0.2,2,Transitional,Elevated patrol — weekly commander review,3939,0.348,0.2727,0.2339,0.3719
